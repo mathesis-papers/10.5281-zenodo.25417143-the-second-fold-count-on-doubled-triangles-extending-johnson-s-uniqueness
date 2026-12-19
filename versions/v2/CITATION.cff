@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/fernando-doubled-triangle-minimum-fold?version=2"
+license: "CC-BY-4.0"

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 61895,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "eabb2b6fc60dfba3c82d7eda761c96dc20425301cab313f2a883b57ebab00058",
+      "sha256": "eabb2b6fc60dfba3c82d7eda761c96dc20425301cab313f2a883b57ebab00058"
+    },
+    "source": {
+      "bytes": 6695,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e444b989ef10dc5531d2cc727b87745e472c1ee1cd7e88e6b82944768db7e914",
+      "sha256": "e444b989ef10dc5531d2cc727b87745e472c1ee1cd7e88e6b82944768db7e914"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Johnson's affirmative answer (Theorem 1, 29 November 2026) to the second Question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani (arXiv:2611.12065v1, §6, p. 11) on uniqueness at 3n folds by tracking color changes in the three boundary rings. For every n ≥ 2 the next fold count is 3n+2. Precisely six good colorings attain it, each obtained from a minimizer by exchanging the two faces at one corner. A single boundary ring with two changes forces the coloring on each sheet to be constant on parallel strips. We count these colorings by their folds and show that all other good colorings have at least 3n+4 folds, a sharp bound.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 61895,
+      "sha256": "eabb2b6fc60dfba3c82d7eda761c96dc20425301cab313f2a883b57ebab00058",
+      "url": "/api/v1/collected-papers/fernando-doubled-triangle-minimum-fold/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T12:18:50.567895313Z",
+    "record": "fernando-doubled-triangle-minimum-fold",
+    "repository_name": "10.5281-zenodo.25417143-the-second-fold-count-on-doubled-triangles-extending-johnson-s-uniqueness",
+    "source": {
+      "bytes": 6695,
+      "sha256": "e444b989ef10dc5531d2cc727b87745e472c1ee1cd7e88e6b82944768db7e914",
+      "url": "/api/v1/collected-papers/fernando-doubled-triangle-minimum-fold/files/source?version=2"
+    },
+    "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T12:18:50.567895313Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "fernando-doubled-triangle-minimum-fold"
+  }
+}

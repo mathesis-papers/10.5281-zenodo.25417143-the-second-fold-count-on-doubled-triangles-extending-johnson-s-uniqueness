@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Good colorings of doubled triangles; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The second fold count on doubled triangles:\\
+extending Johnson's uniqueness theorem for the question of\\
+Fernando, Dhananjaya, Ranasinghe and Priyadarshani}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Johnson's affirmative answer \cite[Theorem~1, 29 November 2026]{J}
+to the second Question of Fernando, Dhananjaya, Ranasinghe and
+Priyadarshani \cite[\S6, p.~11]{F} (arXiv:2611.12065v1) on uniqueness
+at $3n$ folds by tracking color changes in the three boundary rings.
+For every $n\ge2$ the next fold count is $3n+2$. Precisely six good
+colorings attain it, each obtained from a minimizer by exchanging the
+two faces at one corner. A single boundary ring with two changes
+forces the coloring on each sheet to be constant on parallel strips.
+We count these colorings by their folds and show that all other good
+colorings have at least $3n+4$ folds, a sharp bound.
+\end{abstract}
+
+\section{The first two fold counts}
+
+Subdivide an equilateral triangle of integer side $n\ge1$ into unit
+equilateral triangles. Identify two copies along their boundaries
+pointwise to form $T(n)$ \cite[Lemma~2.3, p.~5]{F}. Call the copies
+the front and back sheets and their common boundary the seam.
+A \emph{fold} is an edge between faces of different colors. We count
+each edge once, even when two faces share several edges, and write
+$f(C)$ for the number of folds of a coloring $C$.
+
+A black-and-white face coloring is \emph{good} if the numbers of black
+and white faces incident at each vertex agree modulo three
+\cite[Definition~2.1 and Lemma~2.2, p.~4]{F}. The two faces at each
+corner must then have opposite colors. Every other vertex has six
+incident faces, of which zero, three or six must be black.
+The coloring $B_n$ with black front and white back is good. At each
+noncorner seam vertex three faces come from each sheet, and at each
+interior vertex all six come from one sheet. Its folds are the $3n$
+seam edges.
+
+Fernando et al.\ proved that $3n$ is the minimum \cite[Theorem~1.1, p.~2]{F}
+and asked \cite[\S6, p.~11]{F}:
+\begin{quote}
+Up to the symmetries of $T(n)$ and swapping colors, is $B_n$ the only
+good coloring of $T(n)$ with fold count $3n$?
+\end{quote}
+Johnson \cite[Theorem~1, p.~1]{J} showed that swapping colors suffices.
+We classify the next level as well. A \emph{corner swap} exchanges the
+colors of the front and back unit triangles incident at one chosen corner.
+
+\begin{theorem}\label{main}
+For $n\ge1$, a coloring of $T(n)$ is good with $3n$ folds if and only
+if it is $B_n$ or its global color swap. For $n\ge2$, every other good
+coloring has at least $3n+2$ folds. Equality holds for precisely the six
+colorings obtained by one corner swap from either minimizer.
+\end{theorem}
+
+\section{A boundary ring determines parallel strips}
+
+Use lattice coordinates $x,y$ along unit directions at $60^\circ$ and
+put $z=n-x-y$. The triangle has $x,y,z\ge0$. For $0\le k<n$ the
+strip $k\le x\le k+1$ on each sheet is a chain of $2(n-k)-1$
+faces. In order of increasing $y$ these point alternately up and down,
+starting and ending with an up face. Here an up face has the same
+orientation as the large triangle. Follow the front chain and return
+along the back chain to form the ring $X_k$, crossing the seam on
+$z=0$ and $y=0$. Even a one-face chain gives two distinct crossings.
+Permuting coordinates gives $Y_k,Z_k$. The \emph{boundary rings}
+are $X_0,Y_0,Z_0$.
+
+Write $m(R)$ for the number of changes on a circuit of $R$.
+We recall the count of Fernando et al.\ \cite[Definition~4.1, Lemmas~4.2--4.3
+and \S4.3, pp.~8--10]{F}. Each edge has two coordinates that change by
+one and one constant coordinate. It is crossed once by the ring for
+each changing coordinate at its smaller endpoint value. Hence
+\begin{equation}\label{excess}
+ f(C)-3n=\sum_R \frac{m(R)-2}{2}.
+\end{equation}
+
+To see why each term is nonnegative for good colorings, consider
+successive strips $X_k,X_{k+1}$, with $k\le n-2$.
+At each interior lattice point of $x=k+1$ on one sheet, three
+faces come from each strip. If the old chain is monochromatic, the
+three new faces must agree since their black count is divisible by
+three. These triples of consecutive up, down and up faces overlap
+in one face and cover the new chain, which is therefore monochromatic.
+When the line has no interior lattice point, the new chain has one face.
+At the endpoint $y=0$ there are two old faces and one new face on
+each sheet. If the old ring were all black, four black faces there
+would force six, so the entire new ring would be black. Iterating
+would contradict the opposite colors at the corner $x=n$. Color
+exchange and rotation exclude every monochromatic ring. Thus $m(R)$
+is positive and even.
+
+Johnson propagates information from the corner ring towards the side
+under equality in the total count \cite[\S2, Step~2]{J}. Starting at
+the side instead requires equality on just one ring.
+
+\begin{proposition}\label{strip}
+For a good coloring, $m(X_0)=2$ if and only if, for every $k$, the
+front chain of $X_k$ has a constant color $c_k$ and its back chain
+has the opposite color. Every binary word $c_0,\ldots,c_{n-1}$ gives
+a good coloring this way, with
+\begin{equation}\label{sum}
+ f(C)=3n+2\sum_{\substack{1\le k<n\\c_{k-1}\ne c_k}}(n-k).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Both seam crossings of $X_0$ touch corners and are folds. If $m(X_0)=2$,
+each chain is therefore constant, with opposite colors across sheets.
+The interior triples above propagate constancy to the next chains.
+At $y=0$ the four old faces now include exactly two black ones, so
+exactly one new face is black. This propagates opposition as well.
+
+Conversely, corresponding faces have opposite colors, so every seam
+vertex is balanced. At an interior vertex the faces split into two
+monochromatic triples. The coloring is good and the boundary ring
+$X_0$ changes only at its two ends. All seam edges fold. Inside each
+sheet the only folds are along the lines $x=k$ where the word changes,
+each contributing $n-k$ edges.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+If $f(C)\le3n+2$, at most two terms in \eqref{excess} are positive.
+One of the three boundary rings has two changes. Rotate coordinates
+and apply Proposition~\ref{strip}. The sum in \eqref{sum} is zero
+for a constant word and otherwise at least one. It equals one exactly
+when the sole change is at $k=n-1$, reversing the single face on
+each sheet at the corner $x=n$. For $n\ge2$ the three corners give
+distinct pairs of faces, and the two starting colors give distinct
+choices since a noncorner face remains unchanged. For $n=1$ the
+corner condition alone forces the two minimizers.
+\end{proof}
+
+\section{Counting and sharpness}
+
+\begin{corollary}\label{count}
+Let $\mathcal S_n$ consist of the good colorings with two changes on
+at least one boundary ring. Counting labeled colorings, we have
+\[
+ \sum_{C\in\mathcal S_n} t^{(f(C)-3n)/2}
+ =2+6\left(\prod_{j=1}^{n-1}(1+t^j)-1\right).
+\]
+\end{corollary}
+\begin{proof}
+In a fixed direction choose the initial color and any subset of change
+positions in \eqref{sum}. Each change at $k$ contributes the weight
+$t^{n-k}$. The line $x=k$ meets both other sides. Its first and last
+unit edges (possibly the same edge) are crossed by $Y_0$ and $Z_0$,
+respectively, in addition to their corner folds. Thus every nonconstant word
+belongs to exactly one direction. Only the two minimizers occur
+in all three.
+\end{proof}
+
+\begin{corollary}\label{outside}
+For $n\ge2$ the minimum fold count outside $\mathcal S_n$ is $3n+4$.
+\end{corollary}
+\begin{proof}
+The three boundary rings contribute at least three in \eqref{excess}.
+In fact $f(C)\equiv n\pmod2$. By the tetrahedral description of a
+good coloring \cite[\S1.1, pp.~1--2]{S}, the oriented sphere maps
+simplicially to the tetrahedron boundary with black and white faces
+of opposite signs. The signed counts over the four target faces
+are equal: the image of the sum of the oriented triangles has zero
+boundary, so coefficients of adjacent target faces coincide.
+Thus black minus white is divisible by four. Since there are $2n^2$
+faces, the black count is congruent to $n^2$ modulo two. Counting
+edges on black faces gives three times this count as $f(C)$ plus
+twice the number of black-black edges. This proves the parity claim.
+
+Swap two distinct corners of $B_n$. Opposite pairs still balance
+the seam, and the changed faces touch only seam vertices. Each adds
+one interior fold on each sheet. Every side has a changed corner,
+so its chain contains a changed up face and an unchanged down face.
+All three boundary rings have more than two changes.
+\end{proof}
+
+\begin{corollary}
+For $n\ge2$ the two smallest distinct values of Schwartz's ratio
+$\eta=f^2/(2n^2)$ are $9/2$ and $(3n+2)^2/(2n^2)$, with the same
+equality cases as in Theorem~\ref{main}.
+\end{corollary}
+\begin{proof}
+Squaring is strictly increasing on nonnegative fold counts.
+\end{proof}
+
+The first Question of \cite[\S6, p.~11]{F} concerns a uniform bound
+over primitive Eisenstein parameters. Our strips use sides parallel
+to lattice edges and give no such bound.
+
+\paragraph{Scope of verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean}{\texttt{DoubledTriangleFolds.lean}},
+\texttt{minimum\_fold\_uniqueness} proves the first equivalence of
+Theorem~\ref{main} for $n>0$. The second fold count, strip classification,
+enumeration, parity bound and ratio statements have written proofs
+above. The accompanying program checks all labeled colorings for
+$n=1,2,3$.
+
+\begin{thebibliography}{9}
+\bibitem{F} L. Fernando, E. Dhananjaya, R. Ranasinghe and D. Priyadarshani,
+\emph{Good colorings of doubled triangles and a conjecture of Schwartz},
+\href{https://arxiv.org/abs/2611.12065v1}{arXiv:2611.12065v1} (2026).
+\bibitem{J} J. Johnson,
+\emph{The two-sided coloring is the unique good coloring of the doubled
+triangle with the minimum number of folds}, Zenodo,
+\href{https://doi.org/10.5281/zenodo.24653303}{v1, 29 November 2026},
+\href{https://doi.org/10.5281/zenodo.24667952}{v2, 30 November 2026}.
+\bibitem{S} R. E. Schwartz,
+\emph{Continued Fractions and the 4-Color Theorem},
+\href{https://arxiv.org/abs/2208.05254v7}{arXiv:2208.05254v7} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:fernando-doubled-triangle-minimum-fold:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+      },
+      "lineage": "collected:fernando-doubled-triangle-minimum-fold:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fernando-doubled-triangle-minimum-fold",
+      "scope": "in_scope",
+      "statement": "For $n\\ge1$, a coloring of $T(n)$ is good with $3n$ folds if and only\nif it is $B_n$ or its global color swap. For $n\\ge2$, every other good\ncoloring has at least $3n+2$ folds. Equality holds for precisely the six\ncolorings obtained by one corner swap from either minimizer.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+      "toolchain": null,
+      "version": 2,
+      "work": "fernando-doubled-triangle-minimum-fold"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:fernando-doubled-triangle-minimum-fold:2:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+      },
+      "lineage": "collected:fernando-doubled-triangle-minimum-fold:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fernando-doubled-triangle-minimum-fold",
+      "scope": "in_scope",
+      "statement": "For a good coloring, $m(X_0)=2$ if and only if, for every $k$, the\nfront chain of $X_k$ has a constant color $c_k$ and its back chain\nhas the opposite color. Every binary word $c_0,\\ldots,c_{n-1}$ gives\na good coloring this way, with\n\\begin{equation}\n f(C)=3n+2\\sum_{\\substack{1\\le k<n\\\\c_{k-1}\\ne c_k}}(n-k).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+      "toolchain": null,
+      "version": 2,
+      "work": "fernando-doubled-triangle-minimum-fold"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:fernando-doubled-triangle-minimum-fold:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+      },
+      "lineage": "collected:fernando-doubled-triangle-minimum-fold:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fernando-doubled-triangle-minimum-fold",
+      "scope": "in_scope",
+      "statement": "Let $\\mathcal S_n$ consist of the good colorings with two changes on\nat least one boundary ring. Counting labeled colorings, we have\n\\[\n \\sum_{C\\in\\mathcal S_n} t^{(f(C)-3n)/2}\n =2+6\\left(\\prod_{j=1}^{n-1}(1+t^j)-1\\right).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+      "toolchain": null,
+      "version": 2,
+      "work": "fernando-doubled-triangle-minimum-fold"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:fernando-doubled-triangle-minimum-fold:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+      },
+      "lineage": "collected:fernando-doubled-triangle-minimum-fold:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fernando-doubled-triangle-minimum-fold",
+      "scope": "in_scope",
+      "statement": "For $n\\ge2$ the minimum fold count outside $\\mathcal S_n$ is $3n+4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+      "toolchain": null,
+      "version": 2,
+      "work": "fernando-doubled-triangle-minimum-fold"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:fernando-doubled-triangle-minimum-fold:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "983ee7f7c0d06a6f4be4e501951b30c7c17483a7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/983ee7f7c0d06a6f4be4e501951b30c7c17483a7/D5/S0/FiniteGeometry/DoubledTriangleFolds.lean"
+      },
+      "lineage": "collected:fernando-doubled-triangle-minimum-fold:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fernando-doubled-triangle-minimum-fold",
+      "scope": "in_scope",
+      "statement": "For $n\\ge2$ the two smallest distinct values of Schwartz's ratio\n$\\eta=f^2/(2n^2)$ are $9/2$ and $(3n+2)^2/(2n^2)$, with the same\nequality cases as in Theorem~\\ref{main}.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The second fold count on doubled triangles: extending Johnson's uniqueness theorem for the question of Fernando, Dhananjaya, Ranasinghe and Priyadarshani",
+      "toolchain": null,
+      "version": 2,
+      "work": "fernando-doubled-triangle-minimum-fold"
+    }
+  ]
+}
